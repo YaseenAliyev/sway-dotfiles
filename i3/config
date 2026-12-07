@@ -59,6 +59,19 @@ bindsym $mod+l exec i3lock
 # .desktop file. It is a wrapper around dmenu, so you need that installed.
 # bindcode $mod+40 exec --no-startup-id i3-dmenu-desktop
 
+
+# Launch interactive Flameshot GUI
+bindsym Print exec --no-startup-id flameshot gui
+bindsym $mod+Shift+s exec --no-startup-id flameshot gui
+
+# Quick full-screen capture to ~/Pictures
+bindsym Ctrl+Print exec --no-startup-id flameshot full -p ~/Pictures
+
+# Keep Flameshot floating so it spans monitors properly
+for_window [class="flameshot"] floating enable, border pixel 0
+
+
+
 # change focus
 bindsym $mod+j focus left
 bindsym $mod+k focus down
